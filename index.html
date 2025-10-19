@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kolesterol Edu: Pelajari dan Mainkan!</title>
+    <style>
+        body { background-color: #F0F4F8; font-family: 'Arial', sans-serif; color: #333; transition: all 0.3s; }
+        header { background-color: #B0E0E6; padding: 20px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border-radius: 10px; }
+        nav { background-color: #E0FFFF; padding: 10px; text-align: center; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border-radius: 5px; }
+        nav a { color: #333; margin: 0 10px; text-decoration: none; font-weight: bold; transition: color 0.3s; }
+        nav a:hover { color: #C3B1E1; }
+        section { background-color: #E0FFFF; padding: 20px; margin: 20px; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        section:hover { transform: scale(1.02); }
+        h2 { color: #B0E0E6; text-shadow: 1px 1px 2px rgba(0,0,0,0.1); }
+        h3 { color: #C3B1E1; font-size: 1.1em; }
+        ul { list-style-type: disc; margin-left: 20px; color: #333; }
+        strong { color: #B0E0E6; }
+        em { color: #C3B1E1; }
+        button { background-color: #C3B1E1; color: white; padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; transition: transform 0.2s, background-color 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        button:hover { transform: scale(1.1); background-color: #90EE90; }
+        .correct { color: #90EE90; font-weight: bold; animation: fireworks 0.5s; text-shadow: 1px 1px 2px rgba(0,0,0,0.1); } /* Animasi untuk benar */
+        .wrong { color: #ADD8E6; font-weight: bold; animation: fadeIn 0.5s; }
+        @keyframes fadeIn { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: scale(1); } }
+        @keyframes fireworks { 0% { opacity: 0; transform: scale(0.5) rotate(0deg); } 50% { opacity: 1; transform: scale(1.2) rotate(180deg); } 100% { opacity: 1; transform: scale(1) rotate(360deg); } } /* Animasi sederhana untuk kembang api */
+        .quiz { background-color: #E0FFFF; padding: 20px; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .quiz .option { background-color: #F0F4F8; padding: 10px; margin: 5px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); transition: transform 0.3s, background-color 0.3s; display: flex; align-items: center; }
+        .quiz .option:hover { transform: scale(1.05); background-color: #C3B1E1; }
+        .quiz .option span { margin-left: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kolesterol Edu: Pelajari dan Mainkan!</h1>
+    </header>
+    <nav>
+        <a href="#pengertian">Pengertian</a> |
+        <a href="#penyebab">Penyebab</a> |
+        <a href="#gejala">Gejala</a> |
+        <a href="#pencegahan">Pencegahan</a> |
+        <a href="#penanganan">Penanganan</a> |
+        <a href="#quiz">Main Kuis</a>
+    </nav>
+
+    <section id="pengertian">
+        <h2>Pengertian Kolesterol</h2>
+        <h3>Apa Itu Kolesterol?</h3>
+        <p><strong>Kolesterol</strong> adalah zat lemak esensial yang diproduksi oleh hati dan ditemukan dalam makanan hewani. Tubuh membutuhkannya untuk:</p>
+        <ul>
+            <li>Membangun sel.</li>
+            <li>Memproduksi hormon seperti <em>estrogen dan testosteron</em>.</li>
+            <li>Membantu pencernaan lemak.</li>
+        </ul>
+        <h3>Jenis Kolesterol</h3>
+        <p>Ada dua jenis utama: <strong>LDL (Low-Density Lipoprotein)</strong>, disebut 'kolesterol jahat' karena bisa menumpuk di dinding arteri; dan <strong>HDL (High-Density Lipoprotein)</strong>, disebut 'kolesterol baik' karena membersihkan kolesterol berlebih. Menurut WHO, tingkat sehat di bawah 200 mg/dL.</p>
+        <button onclick="scrollToSection('penyebab')">Selanjutnya</button>
+    </section>
+
+    <section id="penyebab">
+        <h2>Penyebab Kolesterol</h2>
+        <h3>Faktor Utama</h3>
+        <p>Penyebab kolesterol tinggi meliputi:</p>
+        <ul>
+            <li><strong>Gaya hidup</strong>: Diet tinggi lemak jenuh, kurang olahraga, dan obesitas.</li>
+            <li><em>Genetik</em>: Riwayat keluarga dengan hiperkolesterolemia.</li>
+            <li>Lainnya: Usia di atas 40 tahun, diabetes, merokok, dan alkohol berlebih.</li>
+        </ul>
+        <button onclick="scrollToSection('gejala')">Selanjutnya</button>
+    </section>
+
+    <section id="gejala">
+        <h2>Gejala Kolesterol</h2>
+        <h3>Gejala Umum</h3>
+        <p>Kolesterol tinggi sering tanpa gejala, tapi bisa mencakup:</p>
+        <ul>
+            <li>Nyeri dada (angina).</li>
+            <li>Kelelahan kronis atau sesak napas.</li>
+            <li><em>Mati rasa</em> di tangan/kaki dalam kasus berat.</li>
+        </ul>
+        <button onclick="scrollToSection('pencegahan')">Selanjutnya</button>
+    </section>
+
+    <section id="pencegahan">
+        <h2>Pencegahan Kolesterol</h2>
+        <h3>Cara Pencegahan</h3>
+        <p>Langkah-langkah efektif:</p>
+        <ul>
+            <li>Diet sehat: Makan buah, sayur, dan ikan.</li>
+            <li>Olahraga: Minimal 150 menit seminggu.</li>
+            <li>Hindari rokok dan batasi alkohol.</li>
+        </ul>
+        <button onclick="scrollToSection('penanganan')">Selanjutnya</button>
+    </section>
+
+    <section id="penanganan">
+        <h2>Penanganan Kolesterol</h2>
+        <h3>Metode Penanganan</h3>
+        <p>Penanganan meliputi:</p>
+        <ul>
+            <li>Perubahan gaya hidup: Diet dan olahraga.</li>
+            <li>Obat: Seperti statin untuk menurunkan LDL.</li>
+            <li>Prosedur: Angioplasty untuk kasus berat.</li>
+        </ul>
+        <button onclick="scrollToSection('quiz')">Ke Kuis</button>
+    </section>
+
+    <section id="quiz" class="quiz">
+        <h2>Main Kuis: Pilih Makanan Kolesterol!</h2>
+        <p id="progress">Soal 1 dari 5</p>
+        <div id="questionContainer">
+            <p id="question">1. Mana makanan yang bisa menurunkan kolesterol?</p>
+            <div id="optionsContainer"></div>
+        </div>
+        <p id="feedback"></p>
+        <p id="scoreDisplay">Skor: 0/5</p>
+        <script>
+            let currentQuestion = 1;
+            let score = 0;
+            const questions = [
+                { q: "Mana makanan yang bisa menurunkan kolesterol?", answer: "B", options: ["A. Gorengan 🍟", "B. Oatmeal 🥣", "C. Es krim 🍨", "D. Daging merah 🍖"] },
+                { q: "Jenis kolesterol mana yang baik untuk tubuh?", answer: "A", options: ["A. HDL 🛡️", "B. LDL ⚠️", "C. Total Kolesterol 📊", "D. Trigliserida 💧"] },
+                { q: "Apa yang harus dihindari untuk mencegah kolesterol tinggi?", answer: "C", options: ["A. Buah-buahan 🍎", "B. Air putih 💧", "C. Lemak trans 🍔", "D. Sayuran 🥦"] },
+                { q: "Contoh makanan rendah kolesterol adalah:", answer: "D", options: ["A. Keju 🧀", "B. Mentega 🧈", "C. Ayam goreng 🍗", "D. Almond 🌰"] },
+                { q: "Untuk menjaga kolesterol, sebaiknya:", answer: "B", options: ["A. Makan daging berlebih 🍖", "B. Olahraga teratur 🏃", "C. Merokok 🚬", "D. Tidur siang berlebih 😴"] }
+            ];
+
+            function loadQuestion() {
+                const question = questions[currentQuestion - 1];
+                document.getElementById('question').innerHTML = currentQuestion + '. ' + question.q;
+                document.getElementById('progress').innerHTML = 'Soal ' + currentQuestion + ' dari 5';
+                const optionsContainer = document.getElementById('optionsContainer');
+                optionsContainer.innerHTML = '';
+                question.options.forEach(option => {
+                    const [letter, text] = option.split('. ');
+                    const optionElement = document.createElement('div');
+                    optionElement.className = 'option';
+                    optionElement.onclick = () => checkAnswer(letter);
+                    optionElement.innerHTML = `<span>${text}</span>`;
+                    optionsContainer.appendChild(optionElement);
+                });
+            }
+
+            function checkAnswer(userAnswer) {
+                if (userAnswer === questions[currentQuestion - 1].answer) {
+                    score++;
+                    document.getElementById('feedback').innerHTML = '<p class="correct">Benar! +1 poin 🎉</p>';
+                } else {
+                    document.getElementById('feedback').innerHTML = '<p class="wrong">Salah! Coba lagi. 😔</p>';
+                }
+                document.getElementById('scoreDisplay').innerHTML = 'Skor: ' + score + '/5';
+                if (currentQuestion < 5) {
+                    currentQuestion++;
+                    setTimeout(loadQuestion, 1000);
+                } else {
+                    document.getElementById('feedback').innerHTML += '<p>Selesai! Skor akhir: ' + score + '/5 ' + (score === 5 ? '🚀 Wow, sempurna!' : 'Coba lagi ya! 😊') + '</p>';
+                }
+            }
+
+            window.onload = loadQuestion;
+            function scrollToSection(id) {
+                document.getElementById(id).scrollIntoView({behavior: 'smooth'});
+            }
+        </script>
+    </section>
+</body>
+</html>
